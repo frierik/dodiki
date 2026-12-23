@@ -1,3 +1,11 @@
+-- ============================================================
+-- ВНИМАНИЕ: файл сгенерирован скриптом dodiki_sync.py
+-- НЕ РЕДАКТИРОВАТЬ ВРУЧНУЮ. Обновляется через GitHub (резерв — Яндекс.Диск).
+-- ============================================================
+-- _dodiki_patch_applied
+local _saved_settings = dodikiDB_Settings
+local _saved_basics   = dodiki_Basics
+
 
 dodikiDB_Settings = {
 	["minimapAngle"] = 148.2497927517446,
@@ -11191,3 +11199,23 @@ dodikiDB_Export = {
 		["realm"] = "Sirus x5 - 3.3.5a+",
 	}, -- [18]
 }
+
+-- ============================================================
+-- Фиксируем содержимое файла аддона в отдельной переменной,
+-- которую Blizzard НЕ перезаписывает (её нет в SavedVariables).
+-- Это ИСТОЧНИК ЧТЕНИЯ для аддона — данные из папки аддона.
+-- dodikiDB_Export остаётся ПРИЁМНИКОМ ЗАПИСИ (WTF).
+-- ============================================================
+dodikiDB_Source = dodikiDB_Export
+
+-- _dodiki_patch_v2_tracked_from_addon
+-- Восстанавливаем настройки и базовую инфу из WTF,
+-- но список отслеживаемых персонажей берём из файла аддона.
+local _file_settings = dodikiDB_Settings
+local _file_tracked = _file_settings and _file_settings.trackedCharacters
+if _saved_settings then dodikiDB_Settings = _saved_settings end
+if _file_tracked then
+    if type(dodikiDB_Settings) ~= "table" then dodikiDB_Settings = {} end
+    dodikiDB_Settings.trackedCharacters = _file_tracked
+end
+if _saved_basics   then dodiki_Basics   = _saved_basics   end
