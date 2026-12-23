@@ -1,0 +1,26 @@
+## Interface: 30300
+## Title: dodiki |cff7fff7f v2.1|r
+## Notes: Автономный складской аддон
+## Author: frierik
+## Version: 2.1
+## SavedVariables: dodikiDB_Settings, dodiki_Basics, dodikiDB_Export
+## SavedVariablesPerCharacter: dodiki_ExportData
+
+dodikiTracked.lua
+dodikiDB.lua
+dodiki.lua
+Core\Export.lua
+Core\Tooltip.lua
+Core\ItemClassificator.lua
+dodikiInfo.lua
+Core\TabSystem.lua
+Core\Options.lua
+Tabs\SearchTab.lua
+Tabs\ArmorTab.lua
+Tabs\WeaponTab.lua
+Tabs\JewelryTab.lua
+Tabs\RecipesTab.lua
+Tabs\BagsTab.lua
+Tabs\TradeGoodsTab.lua
+Tabs\ConsumablesTab.lua
+Core\MinimapButton.lua
