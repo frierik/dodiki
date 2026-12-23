@@ -17,16 +17,16 @@ dodikiDB_Settings = {
 		["Нашаткань"] = true,
 		["Тканевыйшмот"] = true,
 		["Нашбанк"] = true,
-		["Нашаруда"] = true,
-		["Нашакожа"] = true,
-		["Нашшмот"] = true,
-		["Нашеразное"] = true,
 		["Нашаювелирка"] = true,
+		["Нашакожа"] = true,
+		["Нашеразное"] = true,
+		["Нашшмот"] = true,
+		["Нашаруда"] = true,
 	},
 }
 dodiki_Basics = {
-	["character"] = "Расходники",
-	["timestamp"] = 1798041010,
+	["character"] = "Нашшмот",
+	["timestamp"] = 1798053260,
 	["realm"] = "Sirus x5 - 3.3.5a+",
 }
 dodikiDB_Export = {
@@ -4933,7 +4933,7 @@ dodikiDB_Export = {
 			}, -- [42]
 			{
 				["id"] = 33470,
-				["count"] = 191,
+				["count"] = 354,
 				["name"] = "Ледяная ткань",
 				["link"] = "|cffffffff|Hitem:33470:0:0:0:0:0:0:0:1|h[Ледяная ткань]|h|r",
 			}, -- [43]
@@ -5240,9 +5240,9 @@ dodikiDB_Export = {
 		},
 		["money"] = 1000000,
 		["name"] = "Нашшмот",
-		["free_bag_slots"] = 92,
+		["free_bag_slots"] = 88,
 		["location"] = "Оргриммар",
-		["timestamp"] = 1798040836,
+		["timestamp"] = 1798053260,
 		["free_bank_slots"] = 77,
 		["realm"] = "Sirus x5 - 3.3.5a+",
 	}, -- [10]
@@ -11182,10 +11182,10 @@ dodikiDB_Export = {
 				["link"] = "|cffffffff|Hitem:9264:0:0:0:0:0:0:0:1|h[Эликсир энергии Тьмы]|h|r",
 			}, -- [158]
 		},
-		["location"] = "Оргриммар",
-		["name"] = "Расходники",
 		["money"] = 367500,
+		["name"] = "Расходники",
 		["free_bag_slots"] = 14,
+		["location"] = "Оргриммар",
 		["timestamp"] = 1798041010,
 		["free_bank_slots"] = 32,
 		["realm"] = "Sirus x5 - 3.3.5a+",
