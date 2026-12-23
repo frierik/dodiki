@@ -17,16 +17,16 @@ dodikiDB_Settings = {
 		["Нашаткань"] = true,
 		["Тканевыйшмот"] = true,
 		["Нашбанк"] = true,
-		["Нашаруда"] = true,
-		["Нашакожа"] = true,
-		["Нашшмот"] = true,
-		["Нашеразное"] = true,
 		["Нашаювелирка"] = true,
+		["Нашакожа"] = true,
+		["Нашеразное"] = true,
+		["Нашшмот"] = true,
+		["Нашаруда"] = true,
 	},
 }
 dodiki_Basics = {
-	["character"] = "Нашаткань",
-	["timestamp"] = 1798054689,
+	["character"] = "Нашаруда",
+	["timestamp"] = 1798055467,
 	["realm"] = "Sirus x5 - 3.3.5a+",
 }
 dodikiDB_Export = {
@@ -1274,7 +1274,7 @@ dodikiDB_Export = {
 			}, -- [27]
 			{
 				["id"] = 36923,
-				["count"] = 58,
+				["count"] = 59,
 				["name"] = "Кальцедоний",
 				["link"] = "|cff1eff00|Hitem:36923:0:0:0:0:0:0:0:1|h[Кальцедоний]|h|r",
 			}, -- [28]
@@ -1649,7 +1649,7 @@ dodikiDB_Export = {
 		["name"] = "Нашаруда",
 		["free_bag_slots"] = 19,
 		["location"] = "Оргриммар",
-		["timestamp"] = 1798040645,
+		["timestamp"] = 1798055467,
 		["free_bank_slots"] = 32,
 		["realm"] = "Sirus x5 - 3.3.5a+",
 	}, -- [3]
@@ -3073,7 +3073,7 @@ dodikiDB_Export = {
 		["name"] = "Нашеразное",
 		["free_bag_slots"] = 62,
 		["location"] = "Оргриммар",
-		["timestamp"] = 1798040771,
+		["timestamp"] = 1798055288,
 		["free_bank_slots"] = 51,
 		["realm"] = "Sirus x5 - 3.3.5a+",
 	}, -- [7]
