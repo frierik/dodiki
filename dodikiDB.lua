@@ -17,16 +17,16 @@ dodikiDB_Settings = {
 		["Нашаткань"] = true,
 		["Тканевыйшмот"] = true,
 		["Нашбанк"] = true,
-		["Нашаювелирка"] = true,
-		["Нашакожа"] = true,
-		["Нашеразное"] = true,
-		["Нашшмот"] = true,
 		["Нашаруда"] = true,
+		["Нашакожа"] = true,
+		["Нашшмот"] = true,
+		["Нашеразное"] = true,
+		["Нашаювелирка"] = true,
 	},
 }
 dodiki_Basics = {
-	["character"] = "Банкнаш",
-	["timestamp"] = 1798054640,
+	["character"] = "Нашаткань",
+	["timestamp"] = 1798054689,
 	["realm"] = "Sirus x5 - 3.3.5a+",
 }
 dodikiDB_Export = {
@@ -1792,7 +1792,7 @@ dodikiDB_Export = {
 		["name"] = "Нашаткань",
 		["free_bag_slots"] = 1,
 		["location"] = "Оргриммар",
-		["timestamp"] = 1798040666,
+		["timestamp"] = 1798054689,
 		["free_bank_slots"] = 32,
 		["realm"] = "Sirus x5 - 3.3.5a+",
 	}, -- [4]
