@@ -17,16 +17,16 @@ dodikiDB_Settings = {
 		["Нашаткань"] = true,
 		["Тканевыйшмот"] = true,
 		["Нашбанк"] = true,
-		["Нашаруда"] = true,
-		["Нашакожа"] = true,
-		["Латныйшмот"] = true,
-		["Нашаювелирка"] = true,
 		["Расходники"] = true,
+		["Нашакожа"] = true,
+		["Нашаювелирка"] = true,
+		["Латныйшмот"] = true,
+		["Нашаруда"] = true,
 	},
 }
 dodiki_Basics = {
 	["character"] = "Нашшмот",
-	["timestamp"] = 1798135174,
+	["timestamp"] = 1798135387,
 	["realm"] = "Sirus x5 - 3.3.5a+",
 }
 dodikiDB_Export = {
@@ -5251,7 +5251,7 @@ dodikiDB_Export = {
 			}, -- [95]
 			{
 				["id"] = 4306,
-				["count"] = 39,
+				["count"] = 38,
 				["name"] = "Шелковый материал",
 				["link"] = "|cffffffff|Hitem:4306:0:0:0:0:0:0:0:1|h[Шелковый материал]|h|r",
 			}, -- [96]
@@ -5266,7 +5266,7 @@ dodikiDB_Export = {
 		["name"] = "Нашшмот",
 		["free_bag_slots"] = 72,
 		["location"] = "Оргриммар",
-		["timestamp"] = 1798135174,
+		["timestamp"] = 1798135387,
 		["free_bank_slots"] = 77,
 		["realm"] = "Sirus x5 - 3.3.5a+",
 	}, -- [10]
