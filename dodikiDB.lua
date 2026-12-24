@@ -1,6 +1,6 @@
 
 dodikiDB_Settings = {
-	["minimapAngle"] = -146.6883528314027,
+	["minimapAngle"] = 148.2497927517446,
 	["transparency"] = 1,
 	["trackLocked"] = true,
 	["trackedCharacters"] = {
@@ -8,8 +8,8 @@ dodikiDB_Settings = {
 		["Нашеоружие"] = true,
 		["Кожаныйшмот"] = true,
 		["Банкнаш"] = true,
-		["Нашшмот"] = true,
-		["Нашеразное"] = true,
+		["Расходники"] = true,
+		["Латныйшмот"] = true,
 		["Кольчугашмот"] = true,
 		["Нашедальное"] = true,
 		["Нашапыль"] = true,
@@ -17,16 +17,16 @@ dodikiDB_Settings = {
 		["Нашаткань"] = true,
 		["Тканевыйшмот"] = true,
 		["Нашбанк"] = true,
-		["Расходники"] = true,
-		["Нашакожа"] = true,
 		["Нашаювелирка"] = true,
-		["Латныйшмот"] = true,
+		["Нашакожа"] = true,
+		["Нашеразное"] = true,
+		["Нашшмот"] = true,
 		["Нашаруда"] = true,
 	},
 }
 dodiki_Basics = {
 	["character"] = "Нашшмот",
-	["timestamp"] = 1798135387,
+	["timestamp"] = 1798135683,
 	["realm"] = "Sirus x5 - 3.3.5a+",
 }
 dodikiDB_Export = {
@@ -5266,7 +5266,7 @@ dodikiDB_Export = {
 		["name"] = "Нашшмот",
 		["free_bag_slots"] = 72,
 		["location"] = "Оргриммар",
-		["timestamp"] = 1798135387,
+		["timestamp"] = 1798135683,
 		["free_bank_slots"] = 77,
 		["realm"] = "Sirus x5 - 3.3.5a+",
 	}, -- [10]
