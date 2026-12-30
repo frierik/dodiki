@@ -17,16 +17,16 @@ dodikiDB_Settings = {
 		["Нашаткань"] = true,
 		["Тканевыйшмот"] = true,
 		["Нашбанк"] = true,
-		["Нашаювелирка"] = true,
-		["Нашакожа"] = true,
-		["Нашеразное"] = true,
-		["Нашшмот"] = true,
 		["Нашаруда"] = true,
+		["Нашакожа"] = true,
+		["Нашшмот"] = true,
+		["Нашеразное"] = true,
+		["Нашаювелирка"] = true,
 	},
 }
 dodiki_Basics = {
-	["character"] = "Банкнаш",
-	["timestamp"] = 1798619415,
+	["character"] = "Нашатрава",
+	["timestamp"] = 1798619463,
 	["realm"] = "Sirus x5 - 3.3.5a+",
 }
 dodikiDB_Export = {
@@ -825,7 +825,7 @@ dodikiDB_Export = {
 			}, -- [14]
 			{
 				["id"] = 22787,
-				["count"] = 301,
+				["count"] = 302,
 				["name"] = "Кисейница",
 				["link"] = "|cffffffff|Hitem:22787:0:0:0:0:0:0:0:1|h[Кисейница]|h|r",
 			}, -- [15]
@@ -1104,7 +1104,7 @@ dodikiDB_Export = {
 		["name"] = "Нашатрава",
 		["free_bag_slots"] = 114,
 		["location"] = "Оргриммар",
-		["timestamp"] = 1798040598,
+		["timestamp"] = 1798619463,
 		["free_bank_slots"] = 32,
 		["realm"] = "Sirus x5 - 3.3.5a+",
 	}, -- [2]
