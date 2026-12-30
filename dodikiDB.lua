@@ -17,16 +17,16 @@ dodikiDB_Settings = {
 		["Нашаткань"] = true,
 		["Тканевыйшмот"] = true,
 		["Нашбанк"] = true,
-		["Нашаруда"] = true,
-		["Нашакожа"] = true,
-		["Нашшмот"] = true,
-		["Нашеразное"] = true,
 		["Нашаювелирка"] = true,
+		["Нашакожа"] = true,
+		["Нашеразное"] = true,
+		["Нашшмот"] = true,
+		["Нашаруда"] = true,
 	},
 }
 dodiki_Basics = {
-	["character"] = "Нашатрава",
-	["timestamp"] = 1798619463,
+	["character"] = "Банкнаш",
+	["timestamp"] = 1798619494,
 	["realm"] = "Sirus x5 - 3.3.5a+",
 }
 dodikiDB_Export = {
@@ -256,7 +256,7 @@ dodikiDB_Export = {
 			}, -- [37]
 			{
 				["id"] = 31952,
-				["count"] = 1,
+				["count"] = 2,
 				["name"] = "Кориевый сейф",
 				["link"] = "|cff1eff00|Hitem:31952:0:0:0:0:0:0:0:1|h[Кориевый сейф]|h|r",
 			}, -- [38]
@@ -286,7 +286,7 @@ dodikiDB_Export = {
 			}, -- [42]
 			{
 				["id"] = 37700,
-				["count"] = 44,
+				["count"] = 49,
 				["name"] = "Кристаллизованный воздух",
 				["link"] = "|cffffffff|Hitem:37700:0:0:0:0:0:0:0:1|h[Кристаллизованный воздух]|h|r",
 			}, -- [43]
@@ -731,9 +731,9 @@ dodikiDB_Export = {
 		},
 		["money"] = 0,
 		["name"] = "Банкнаш",
-		["free_bag_slots"] = 10,
+		["free_bag_slots"] = 9,
 		["location"] = "Оргриммар",
-		["timestamp"] = 1798619415,
+		["timestamp"] = 1798619494,
 		["free_bank_slots"] = 45,
 		["realm"] = "Sirus x5 - 3.3.5a+",
 	}, -- [1]
